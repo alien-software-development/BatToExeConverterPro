@@ -1,16 +1,16 @@
 ================================================================================
-ALIEN BAT TO EXE STUDIO PRO v4.1 — OFFICIAL LAUNCH & SOCIAL KIT
+ALIEN BAT TO EXE STUDIO PRO v4.2 — OFFICIAL LAUNCH & SOCIAL KIT
 ================================================================================
 
 --------------------------------------------------------------------------------
 📱 1. WHATSAPP / DIRECT CLIENT BROADCAST
 --------------------------------------------------------------------------------
 
-🔥 *NEW RELEASE: Alien BAT to EXE Studio Pro v4.1 (Cross-Platform C# Edition)* 🔥
+🔥 *NEW RELEASE: Alien BAT to EXE Studio Pro v4.2 (Cross-Platform C# Edition)* 🔥
 
 Built 100% in native C# (.NET 10 + Avalonia UI) with *zero installation required* — runs standalone on *Windows (x64 & x86)*, *macOS (Apple Silicon & Intel)*, and *Linux (x64 & ARM64)*! 👽⚡
 
-✨ *WHAT'S NEW IN v4.1 PRO:*
+✨ *WHAT'S NEW IN v4.2 PRO:*
 🗄 *100% Encrypted Internal SQLite Vault* — Hardware-bound SQLCipher AES-256 + row-level AES-256-GCM protects license state and audit logs.
 🎨 *Live Icon Preview + 13 Preset Icons* — Instant icon preview with new *Backup Vault* and *Database* icons embedded cleanly into every `.exe`.
 📜 *Pro Script Editor + Live DB Backup Demos* — Includes *MySQL Backup*, *Oracle Live Backup (`backup_live_database.bat`)*, and *PostgreSQL Backup* templates.
@@ -19,14 +19,15 @@ Built 100% in native C# (.NET 10 + Avalonia UI) with *zero installation required
 🔑 *`.alien` License File Activation* — 1-click `.alien` file import with Ed25519 asymmetric verification.
 🔄 *Mandatory GitHub Auto-Updater* — Keeps every workstation updated automatically with SHA-256 verified GitHub releases.
 
-📥 *Direct Download Paths (v4.1.0):*
-• GitHub Release : https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.1.0
-• Windows x64    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-win-x64.zip
-• Windows x86    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-win-x86.zip
-• macOS ARM64    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-osx-arm64.zip
-• macOS Intel    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-osx-x64.zip
-• Linux x64      : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-linux-x64.tar.gz
-• Linux ARM64    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-linux-arm64.tar.gz
+📥 *Direct Download Paths (v4.2.0):*
+• GitHub Release : https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.2.0
+• Offline Installer : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExePro_Setup-win-x64.exe
+• Windows x64    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-win-x64.zip
+• Windows x86    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-win-x86.zip
+• macOS ARM64    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-osx-arm64.zip
+• macOS Intel    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-osx-x64.zip
+• Linux x64      : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-linux-x64.tar.gz
+• Linux ARM64    : https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-linux-arm64.tar.gz
 
 💬 *Pro Lifetime Activation (.alien License) & Enterprise Inquiries:*
 📞 WhatsApp: https://wa.me/8801710978997
@@ -36,11 +37,11 @@ Built 100% in native C# (.NET 10 + Avalonia UI) with *zero installation required
 💼 2. LINKEDIN & FACEBOOK PROFESSIONAL POST
 --------------------------------------------------------------------------------
 
-🚀 Announcing: Alien BAT to EXE Studio Pro v4.1 (Cross-Platform C# Edition)
+🚀 Announcing: Alien BAT to EXE Studio Pro v4.2 (Cross-Platform C# Edition)
 
 We've re-engineered Alien BAT to EXE Studio Pro in C# (.NET 10 + Avalonia UI) for Windows, macOS, and Linux — packaged as 100% standalone single-file binaries with zero runtime installation required.
 
-Key v4.1 Highlights:
+Key v4.2 Highlights:
 🔒 AES-256-CBC + Level 4 Quantum Batch Armor (`cmd.exe` native execution)
 🗄 100% Encrypted Internal SQLite Database (SQLCipher + AES-256-GCM)
 🔐 PHP Code Protector (Website-ready AES-256 + Security Text lock)
@@ -50,7 +51,7 @@ Key v4.1 Highlights:
 🔑 Ed25519 Hardware-Locked `.alien` License Files & Mandatory GitHub Auto-Updates
 
 📥 Download for Windows, macOS, and Linux:
-🔗 https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.1.0
+🔗 https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.2.0
 
 #DevOps #CSharp #AvaloniaUI #CyberSecurity #BatchScripting #PHPProtection #OracleBackup #MySQLBackup #AlienSoftware
 
@@ -58,7 +59,7 @@ Key v4.1 Highlights:
 📢 3. TELEGRAM / DISCORD RELEASE ANNOUNCEMENT
 --------------------------------------------------------------------------------
 
-👽 ALIEN BAT TO EXE STUDIO PRO v4.1.0 RELEASED! 👽
+👽 ALIEN BAT TO EXE STUDIO PRO v4.2.0 RELEASED! 👽
 
 ✅ 100% Self-Contained C# (.NET 10 + Avalonia UI) — Zero Install Needed
 ✅ Windows x64/x86 • macOS ARM64/x64 • Linux x64/ARM64
@@ -69,7 +70,7 @@ Key v4.1 Highlights:
 ✅ 1-Click `.alien` License Activation + Mandatory GitHub Auto-Updater
 
 📥 Direct Downloads:
-https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.1.0
+https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.2.0
 
 💬 Support & Pro Licenses: https://wa.me/8801710978997
 ================================================================================

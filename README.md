@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="Assets/banner.png" alt="Alien BAT to EXE Studio Pro v4.1 Banner" width="100%" />
+  <img src="Assets/banner.png" alt="Alien BAT to EXE Studio Pro v4.2 Banner" width="100%" />
 </div>
 
-# Alien BAT to EXE Studio Pro v4.1
+# Alien BAT to EXE Studio Pro v4.2
 
-[![Version](https://img.shields.io/badge/Release-v4.1.0%20Pro%20C%23-00ffaa.svg)](https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.1.0)
+[![Version](https://img.shields.io/badge/Release-v4.2.0%20Pro%20C%23-00ffaa.svg)](https://github.com/alien-software-development/BatToExeConverterPro/releases/tag/v4.2.0)
 [![Platform](https://img.shields.io/badge/Platforms-Windows%20x64%2Fx86%20%7C%20macOS%20arm64%2Fx64%20%7C%20Linux%20x64%2Farm64-00dcff.svg)](https://github.com/alien-software-development/BatToExeConverterPro/releases/latest)
 [![Framework](https://img.shields.io/badge/.NET-10%20%2B%20Avalonia%20UI-8b5cf6.svg)](https://github.com/alien-software-development/BatToExeConverterPro)
 [![Database](https://img.shields.io/badge/Internal%20Storage-SQLCipher%20%2B%20AES--256--GCM-00ffaa.svg)](https://github.com/alien-software-development/BatToExeConverterPro)
@@ -13,16 +13,17 @@
 
 ---
 
-## Direct Download Paths (GitHub Release v4.1.0)
+## Direct Download Paths (GitHub Release v4.2.0)
 
 | Platform | Architecture | Direct Download Link | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| **Windows** | `win-x64` (64-bit) | [BatToExeConverterPro-win-x64.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-win-x64.zip) | [win-x64.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-win-x64.zip.sha256) |
-| **Windows** | `win-x86` (32-bit) | [BatToExeConverterPro-win-x86.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-win-x86.zip) | [win-x86.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-win-x86.zip.sha256) |
-| **macOS** | `osx-arm64` (Apple Silicon) | [BatToExeConverterPro-osx-arm64.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-osx-arm64.zip) | [osx-arm64.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-osx-arm64.zip.sha256) |
-| **macOS** | `osx-x64` (Intel) | [BatToExeConverterPro-osx-x64.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-osx-x64.zip) | [osx-x64.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-osx-x64.zip.sha256) |
-| **Linux** | `linux-x64` (64-bit) | [BatToExeConverterPro-linux-x64.tar.gz](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-linux-x64.tar.gz) | [linux-x64.tar.gz.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-linux-x64.tar.gz.sha256) |
-| **Linux** | `linux-arm64` (ARM64) | [BatToExeConverterPro-linux-arm64.tar.gz](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-linux-arm64.tar.gz) | [linux-arm64.tar.gz.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.1.0/BatToExeConverterPro-linux-arm64.tar.gz.sha256) |
+| **Windows** | `win-x64` Offline Installer | [BatToExePro_Setup-win-x64.exe](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExePro_Setup-win-x64.exe) | [Setup-win-x64.exe.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExePro_Setup-win-x64.exe.sha256) |
+| **Windows** | `win-x64` (64-bit Portable) | [BatToExeConverterPro-win-x64.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-win-x64.zip) | [win-x64.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-win-x64.zip.sha256) |
+| **Windows** | `win-x86` (32-bit) | [BatToExeConverterPro-win-x86.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-win-x86.zip) | [win-x86.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-win-x86.zip.sha256) |
+| **macOS** | `osx-arm64` (Apple Silicon) | [BatToExeConverterPro-osx-arm64.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-osx-arm64.zip) | [osx-arm64.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-osx-arm64.zip.sha256) |
+| **macOS** | `osx-x64` (Intel) | [BatToExeConverterPro-osx-x64.zip](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-osx-x64.zip) | [osx-x64.zip.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-osx-x64.zip.sha256) |
+| **Linux** | `linux-x64` (64-bit) | [BatToExeConverterPro-linux-x64.tar.gz](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-linux-x64.tar.gz) | [linux-x64.tar.gz.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-linux-x64.tar.gz.sha256) |
+| **Linux** | `linux-arm64` (ARM64) | [BatToExeConverterPro-linux-arm64.tar.gz](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-linux-arm64.tar.gz) | [linux-arm64.tar.gz.sha256](https://github.com/alien-software-development/BatToExeConverterPro/releases/download/v4.2.0/BatToExeConverterPro-linux-arm64.tar.gz.sha256) |
 
 **Always-Latest Canonical URLs:**
 - Windows x64: `https://github.com/alien-software-development/BatToExeConverterPro/releases/latest/download/BatToExeConverterPro-win-x64.zip`
@@ -34,7 +35,7 @@
 
 ---
 
-## Core Pro Features (v4.1)
+## Core Pro Features (v4.2)
 
 - **100% Standalone Single-File C# Builds**:
   - Bundles .NET 10 runtime, Avalonia UI, SQLCipher, and all 13 Preset Icons internally — **zero installation required** on Windows (`win-x64`, `win-x86`), macOS (`osx-arm64`, `osx-x64`), and Linux (`linux-x64`, `linux-arm64`).
