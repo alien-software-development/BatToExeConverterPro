@@ -11,11 +11,22 @@
 *.booproj
 *.sln.docstates
 
-# Build artifacts (ignore intermediate debug files, preserve release executables)
+# Build artifacts
 *.pdb
 *.tmp
+publish_out/
+Release_Build/
 
 # System Files
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+*.spec
+
