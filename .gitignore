@@ -11,11 +11,18 @@
 *.booproj
 *.sln.docstates
 
-# Build artifacts
+# Build artifacts & private developer secrets (never commit)
 *.pdb
 *.tmp
+*.alien
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
 publish_out/
 Release_Build/
+src/BatToExePro.Keygen/
 
 # System Files
 Thumbs.db
